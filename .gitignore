@@ -11,4 +11,11 @@ Thumbs.db
 states/**/tmp/
 environments/**/tmp/
 
-.obsidian/
+# Obsidian 配置：提交配置和插件，clone 后开箱可用；不提交个人窗口布局
+.obsidian/*
+!.obsidian/app.json
+!.obsidian/appearance.json
+!.obsidian/community-plugins.json
+!.obsidian/core-plugins.json
+!.obsidian/templates.json
+!.obsidian/plugins
