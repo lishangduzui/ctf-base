@@ -10,3 +10,5 @@ Thumbs.db
 # 沙箱运行时产物（体积大、可重建）
 states/**/tmp/
 environments/**/tmp/
+
+.obsidian/
