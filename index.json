@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-30T03:17:11+00:00",
+  "count": 3,
+  "entries": [
+    {
+      "id": "pwn-cleanroom",
+      "type": "writeup",
+      "title": "clean-room",
+      "category": "pwn",
+      "tags": [
+        "heap",
+        "asan",
+        "seccomp",
+        "record-manager"
+      ],
+      "status": "draft",
+      "difficulty": "hard",
+      "source": "{ event: CTF, year: 2026 }",
+      "skill": "",
+      "path": "knowledge/pwn/writeups/cleanroom.md",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "rev-hint-me-maybe",
+      "type": "writeup",
+      "title": "Hint Me Maybe",
+      "category": "rev",
+      "tags": [
+        "ttf",
+        "hinting",
+        "spn",
+        "subleq",
+        "reverse"
+      ],
+      "status": "draft",
+      "difficulty": "medium",
+      "source": "{ event: HintMeMaybe, year: 2026 }",
+      "skill": "skills/rev-ttf-hinting",
+      "path": "knowledge/rev/writeups/hint-me-maybe.md",
+      "last_updated": "2026-12-30"
+    },
+    {
+      "id": "web-sqli-methodology",
+      "type": "technique",
+      "title": "SQL 注入方法论",
+      "category": "web",
+      "tags": [
+        "sqli",
+        "mysql",
+        "注入",
+        "速查"
+      ],
+      "status": "draft",
+      "difficulty": null,
+      "source": null,
+      "skill": null,
+      "path": "knowledge/web/techniques/sql-injection.md",
+      "last_updated": "2026-12-30"
+    }
+  ]
+}
